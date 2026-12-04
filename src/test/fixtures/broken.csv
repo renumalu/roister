@@ -1,0 +1,9 @@
+Email,First Name,Title,Company Name,Company Website
+ok1@acme.com,Ann,Head of Sales,Acme Inc,acme.com
+,Bob,Director,Acme Inc,acme.com
+not-an-email,Cy,VP Sales,Acme Inc,acme.com
+"bad@acme.com,"Dee,Manager,Acme Inc,acme.com
+extra@acme.com,Eve,Lead,Acme,acme.com,EXTRA,MORE
+short@acme.com,Fay
+ok2@beta.io,Gus,Head of Growth,"Beta, LLC",beta.io
+ok3@gamma.com,Hal,VP Sales,Gamma,gamma.com
